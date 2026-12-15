@@ -1,0 +1,6 @@
+{
+  "name": "Energy Flow Bar Card",
+  "filename": "energy-flow-bar-card.js",
+  "render_readme": true,
+  "homeassistant": "2026.1.0"
+}
