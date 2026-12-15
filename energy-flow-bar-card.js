@@ -16,7 +16,7 @@
  * MIT License
  */
 
-const CARD_VERSION = "1.0.0";
+const CARD_VERSION = "1.0.1";
 const CARD_TAG = "energy-flow-bar-card";
 const REPO_URL = "https://github.com/thomastunc/energy-flow-bar-card";
 
@@ -652,12 +652,16 @@ class EnergyFlowBarCard extends HTMLElement {
 }
 
 const STYLE = `
-  :host { display: block; }
-  ha-card { padding: 10px 14px 14px; box-sizing: border-box; height: 100%; }
+  :host { display: block; height: 100%; }
+  /* Fits a 2-row tile in the sections grid (2 × 56 px + 8 px gap = 120 px) and fills it exactly. */
+  ha-card {
+    padding: 8px 14px 12px; box-sizing: border-box; height: 100%;
+    display: flex; flex-direction: column;
+  }
 
   .header {
     display: flex; align-items: center; justify-content: space-between;
-    min-height: 28px; margin-bottom: 6px;
+    min-height: 24px; margin-bottom: 4px; flex: 0 0 auto;
     color: var(--secondary-text-color); text-decoration: none;
   }
   a.header { cursor: pointer; border-radius: 8px; }
@@ -665,14 +669,17 @@ const STYLE = `
   .title { font-size: 13px; font-weight: 600; letter-spacing: 0.01em; }
   .header ha-icon { --mdc-icon-size: 20px; margin-right: -4px; }
 
-  .flow { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 6px; align-items: center; }
+  .flow {
+    flex: 1 1 auto; display: grid; grid-template-columns: minmax(0, 1fr);
+    row-gap: 6px; align-items: center; align-content: center;
+  }
   .flow.with-side { grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; }
   .side { font-size: 13px; font-weight: 500; color: var(--secondary-text-color); min-width: 22px; }
 
-  .bar { display: flex; gap: ${GAP_PX}px; height: 32px; min-width: 0; }
+  .bar { display: flex; gap: ${GAP_PX}px; height: 28px; min-width: 0; }
   .seg {
     all: unset; box-sizing: border-box;
-    flex: 0 1 0; min-width: 0; border-radius: 9px;
+    flex: 0 1 0; min-width: 0; border-radius: 8px;
     display: flex; align-items: center; justify-content: center; gap: 5px;
     overflow: hidden; white-space: nowrap;
     font-family: inherit; font-size: 14px; font-weight: 600;
