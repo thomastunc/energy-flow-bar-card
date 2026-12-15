@@ -1,5 +1,7 @@
 # Energy Flow Bar Card
 
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomastunc&repository=energy-flow-bar-card&category=plugin)
+
 A compact Home Assistant tile that shows **where your power comes from and where it goes, right now**, in two bars:
 
 - **In**: solar, battery, grid
@@ -43,6 +45,12 @@ Prefer the colours of the Energy dashboard? Set `palette: ha`.
 ## Installation
 
 ### HACS
+
+[![Open your Home Assistant instance and open this repository in the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomastunc&repository=energy-flow-bar-card&category=plugin)
+
+Click the button above, then **Download** and reload your browser.
+
+Or add it by hand:
 
 1. HACS → ⋮ → **Custom repositories**
 2. Add `https://github.com/thomastunc/energy-flow-bar-card`, type **Dashboard**
