@@ -2,6 +2,10 @@
 
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomastunc&repository=energy-flow-bar-card&category=plugin)
 
+[![Validate](https://github.com/thomastunc/energy-flow-bar-card/actions/workflows/validate.yml/badge.svg)](https://github.com/thomastunc/energy-flow-bar-card/actions/workflows/validate.yml)
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
+[![GitHub release](https://img.shields.io/github/v/release/thomastunc/energy-flow-bar-card)](https://github.com/thomastunc/energy-flow-bar-card/releases)
+
 A compact Home Assistant tile that shows **where your power comes from and where it goes, right now**, in two bars:
 
 - **In**: solar, battery, grid
